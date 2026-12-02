@@ -51,25 +51,23 @@ If the tenant receives rental assistance, include the program paperwork that sho
 
 **Tell the tenant what changes.** Give them a note that says when the new owner takes over, who to contact for repairs, and where to send their next rent payment.
 
-## Should you keep the rental or sell it?
+## Before the new owner takes over
 
-If you’re still undecided, estimate what the rental would put in your pocket over the next year. Start with the rent you expect to collect and subtract the mortgage payments, taxes, insurance, and upkeep. Allow for any likely vacancy and larger repairs coming up, then think about how much time you want to spend managing the property for another year.
-
-If you sell, look at what you’d have left after paying off the mortgage and covering selling costs. Think about what you’d do with that money and whether you’d buy this same rental today at its current value. Our guide to [keeping or selling your rental](/landlords#should-you-keep-the-rental-or-sell-it) walks through that decision in more detail.
+Once you’ve weighed [keeping your rental or selling it](/landlords#should-you-keep-the-rental-or-sell-it) and decided to sell with the tenant in place, focus on getting ready for closing. Have the current lease and rent records handy, and put your agreement with the buyer about rent and the security deposit in writing.
 
 # Final CTA
 
 ## Section Label
 
-Compare Your Options
+Ready When You Are
 
 ## Primary Headline
 
-Want an offer with the tenant still in place?
+Get a cash offer for your rental with the tenant in place
 
 ## Supporting Copy
 
-Get a no-obligation as-is cash offer for your Ohio rental and compare a direct sale with listing it while the tenant is still living there.
+Tell us about your Ohio rental and the current lease. We can evaluate the house as-is while the tenant is still living there and make a no-obligation offer.
 
 ## Primary CTA
 
@@ -84,14 +82,14 @@ Get a no-obligation as-is cash offer for your Ohio rental and compare a direct s
 ### Benefit 1
 
 - Icon: `Banknote`
-- Heading: Sell With the Tenant in Place
-- Supporting Copy: Get an offer for the rental in its current condition with the existing tenancy.
+- Heading: Fewer Showings
+- Supporting Copy: Arrange a visit with us without scheduling showings for multiple buyers.
 
 ### Benefit 2
 
 - Icon: `Clock`
-- Heading: Compare Closing Timelines
-- Supporting Copy: Discuss a closing date and see how it fits your lease and sale plans.
+- Heading: Plan Your Closing
+- Supporting Copy: Discuss a closing date that gives you time to sort out rent and the security deposit.
 
 [3]: https://codes.ohio.gov/ohio-revised-code/section-5321.04
 [4]: https://codes.ohio.gov/ohio-revised-code/section-5321.05
