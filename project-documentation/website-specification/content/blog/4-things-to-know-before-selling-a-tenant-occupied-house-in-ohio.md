@@ -20,6 +20,8 @@ Image height: 1024
 
 You’ve given it some thought and decided it’s time to sell your Ohio rental. It’s still your tenant’s home, and you’re moving forward with an as-is sale while they live there. Take a moment to go through this checklist so you know what to expect and where to start.
 
+If you’re still weighing the decision, our guide to [keeping or selling your rental](/landlords#should-you-keep-the-rental-or-sell-it) can help you run the numbers.
+
 ## 1. Check where the tenant stands on the lease
 
 Start with the current lease and any updates you and the tenant have agreed to. When you share the lease with a buyer, tell them whether the tenant rents month to month or has a lease through a specific date. For example, if you expect to close at the end of March and the lease runs through June 30, the buyer can see that there are about three months left on the current term.
@@ -50,10 +52,6 @@ If the tenant receives rental assistance, include the program paperwork that sho
 **Security deposit.** If the tenant is staying, the seller usually passes the deposit to the buyer at closing or gives the buyer a credit for it. That gives the buyer the funds to return any amount due to the tenant when the tenancy ends. Make sure the closing paperwork shows the amount and who will handle the refund.
 
 **Tell the tenant what changes.** Give them a note that says when the new owner takes over, who to contact for repairs, and where to send their next rent payment.
-
-## Before the new owner takes over
-
-Once you’ve weighed [keeping your rental or selling it](/landlords#should-you-keep-the-rental-or-sell-it) and decided to sell with the tenant in place, focus on getting ready for closing. Have the current lease and rent records handy, and put your agreement with the buyer about rent and the security deposit in writing.
 
 # Final CTA
 
