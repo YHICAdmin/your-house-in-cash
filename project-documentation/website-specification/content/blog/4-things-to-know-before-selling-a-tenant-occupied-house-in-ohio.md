@@ -1,6 +1,6 @@
 Main topic: Selling a House
 
-Meta title: 4 Things to Know Before Selling an Ohio House With Tenants
+Meta title: 4 Things to Do Before Selling an Ohio House With Tenants
 
 Meta description: Selling an Ohio rental with a tenant in place? Check the lease, plan showings, gather rental records, and settle rent and the security deposit at closing.
 
@@ -16,7 +16,7 @@ Image width: 1536
 
 Image height: 1024
 
-# 4 Things to Know Before Selling a Tenant-Occupied House in Ohio
+# 4 Things to Do Before Selling a Tenant-Occupied House in Ohio
 
 You’ve given it some thought and decided it’s time to sell your Ohio rental. It’s still your tenant’s home, and you’re moving forward with an as-is sale while they live there. Take a moment to go through this checklist so you know what to expect and where to start.
 
