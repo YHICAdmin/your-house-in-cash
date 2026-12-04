@@ -38,7 +38,7 @@ A contingency is a condition in the agreement that can give the buyer a way to c
 
 ## 5. What are you agreeing to fix or leave behind?
 
-Check whether the agreement or any addendum commits you to repairs, a cleanout, or leaving appliances behind. If you agreed to leave the range and take the garage freezer, make sure both are spelled out. If you’re selling as-is, read the inspection language too. Depending on the contract, the buyer may still be able to inspect the house, ask for a credit, or cancel. ([Sample Ohio purchase agreement][3])
+Check whether the agreement or any addendum commits you to repairs, a cleanout, or leaving appliances behind. If you agreed to leave the stove and oven and take the garage freezer, make sure both are spelled out. If you’re selling as-is, read the inspection language too. Depending on the contract, the buyer may still be able to inspect the house, ask for a credit, or cancel.
 
 ## 6. What has to be cleared before closing?
 
@@ -47,6 +47,10 @@ Read the title section for any deadlines to resolve ownership issues or pay off 
 ## 7. When do you close and hand over the keys?
 
 Check the closing date and the possession date. The possession date is when the buyer gets the right to take over the property. It can be the same day as closing or a later date by agreement. If you’re staying after closing, look for the exact move-out time and any fees or deposits. If a tenant is staying, check that the agreement reflects the existing lease and how rent and the deposit will be handled. ([Sample Ohio purchase agreement][3], [selling a tenant-occupied house in Ohio](/blog/4-things-to-know-before-selling-a-tenant-occupied-house-in-ohio))
+
+## What the Your House in Cash agreement looks like
+
+The [Your House in Cash purchase agreement (PDF)](/documents/your-house-in-cash-purchase-agreement.pdf) is a blank example you can compare with an offer you receive. It has a place to write in the inspection period and separate choices for belongings and appliances. When you compare offers, look at how those blanks are filled in. They tell you how long the buyer has to cancel under the inspection clause and what you’ve agreed to leave behind.
 
 # Final CTA
 
