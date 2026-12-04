@@ -20,9 +20,9 @@ Image height: 1024
 
 Two offers can have the same price and leave you with different amounts at closing. The purchase agreement also tells you how long the buyer has to back out, what work you’ve agreed to do, and when you’ll need to hand over the keys. Here are seven things to check before you sign.
 
-## 1. Who is buying the house?
+## 1. Who’s on the contract, and who might close?
 
-Check the buyer’s name and make sure the address and any parcel numbers match what you intend to sell. If the buyer is a company, check which company is named in the agreement. Look for wording like “and/or assigns,” which can let the buyer transfer the contract to someone else. Check whether your consent is required and whether the original buyer would still be responsible for closing. Our [Ohio real estate wholesaling guide](/blog/what-is-real-estate-wholesaling-in-ohio) explains how assignments work.
+Check the name of the person or company signing the agreement. If the contract allows assignment, the original buyer may transfer the agreement to another buyer who would close on the house. Ask who you’ll work with through closing and whether the price, closing date, or other terms would change. Our [Ohio real estate wholesaling guide](/blog/what-is-real-estate-wholesaling-in-ohio) explains how assignments work.
 
 ## 2. How much will you actually keep?
 
