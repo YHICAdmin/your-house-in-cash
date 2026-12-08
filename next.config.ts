@@ -17,11 +17,18 @@ const retiredAreaSlugs = [
 
 const nextConfig: NextConfig = {
   async redirects() {
-    return retiredAreaSlugs.map((slug) => ({
-      source: `/sell-your-house-fast-as-is-${slug}`,
-      destination: "/",
-      permanent: true,
-    }));
+    return [
+      ...retiredAreaSlugs.map((slug) => ({
+        source: `/sell-your-house-fast-as-is-${slug}`,
+        destination: "/",
+        permanent: true,
+      })),
+      {
+        source: "/blog/selling-a-tenant-occupied-house-on-the-market",
+        destination: "/blog/selling-a-house-with-or-without-tenants",
+        permanent: true,
+      },
+    ];
   },
 };
 
